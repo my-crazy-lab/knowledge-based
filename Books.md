@@ -5,6 +5,10 @@
 - Modern Robotics (Kevin Lynch & Frank Park)
 - AI at the Edge: Solving Real-World Problems with Embedded Machine Learning
 - Think DSP: Digital Signal Processing in Python
+- The Disappearing Spoon: done
+- Introduction to Modern Climate Change
+- Infinite Powers: How Calculus Reveals the Secrets of the Universe
+- Súng , vi trùng và thép
 - Reverse Engineering
     - (3/10) Reverse Engineering for Beginners
         - 30/898 (943) 3.1
